@@ -1,0 +1,21 @@
+.esas-buttons{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: row;
+flex-wrap: nowrap;
+gap: 12px;
+margin-bottom: 20px;
+width: 100%;
+}
+
+
+.continent-btn {
+padding: 10px 15px;
+background: #ccc;
+color: #222;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
